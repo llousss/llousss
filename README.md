@@ -34,3 +34,35 @@ Gemini (Vertex AI) · pytest · GitHub Actions · PyInstaller · serviços do Wi
 
 [LinkedIn](https://www.linkedin.com/in/matheus-lima-a83247436/) · matheusgiacomello13@gmail.com ·
 [currículo (PDF)](https://matheusggl.pages.dev/curriculo-matheus-lima.pdf)
+
+---
+
+<details>
+<summary><b>English</b></summary>
+
+### Matheus Lima
+
+Developer in the IT team of a trucking company in Campinas, Brazil. I integrate the company's ERP with
+e-mail and WhatsApp: AI-assisted reading of transport orders, messaging with truck drivers, and the
+services that run all of it, with monitoring and tests before every release. Open to opportunities.
+
+**Portfolio with case studies (Portuguese):** [matheusggl.pages.dev](https://matheusggl.pages.dev)
+
+The repositories below are anonymized copies of systems running in production: names, data and
+addresses were replaced; the logic is the original. Each README covers the problem, the architecture
+and the design decisions (in Portuguese).
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [pedidos-por-email](https://github.com/llousss/pedidos-por-email) | Reads transport orders sent by e-mail; an LLM extracts the order and an operator reviews it before it is written to the ERP | Python, Flask, Gemini, SQL Server |
+| [gateway-whatsapp](https://github.com/llousss/gateway-whatsapp) | Single entry point for the official WhatsApp API: signed webhook, deduplication and routing of each message to the right system | Python, Flask, SQLite, WhatsApp Cloud API |
+| [painel-servidor](https://github.com/llousss/painel-servidor) | Deploys, tests on an isolated copy, backs up and monitors 23 internal systems running as Windows services | Python, Flask, WinSW, GitHub Actions |
+| [aviso-chegada](https://github.com/llousss/aviso-chegada) | E-mails the customer when the truck arrives, waits and leaves, with an audit dashboard | T-SQL, Python |
+| [cadastros-ia](https://github.com/llousss/cadastros-ia) | Turns a photo or PDF of a driver's license, vehicle document or invoice into an ERP record ready for review | Python, Gemini, Flask |
+| [helpdesk-nfc](https://github.com/llousss/helpdesk-nfc) | Tickets opened from an NFC tag on each device, with a Windows agent running signed actions (Ed25519) | Python, Flask, Ed25519 |
+| [toledo-retifica](https://github.com/llousss/toledo-retifica) | Management system for an engine machine shop with three branches: work orders, stock, finance and payroll | Flask, SQLAlchemy, MySQL |
+
+**Tech:** Python · Flask · FastAPI · JavaScript · SQL Server (T-SQL) · MySQL · SQLite · SQLAlchemy ·
+Gemini (Vertex AI) · pytest · GitHub Actions · PyInstaller · Windows services · PowerShell
+
+</details>
