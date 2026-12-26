@@ -14,9 +14,9 @@ foram trocados; a lógica é a original. Cada README traz o problema, a arquitet
 | Projeto | O que resolve | Stack |
 | --- | --- | --- |
 | [pedidos-por-email](https://github.com/llousss/pedidos-por-email) | Lê os e-mails de pedido de transporte, a IA extrai o pedido e o operador confere antes de gravar no ERP | Python, Flask, Gemini, SQL Server |
+| [aviso-chegada](https://github.com/llousss/aviso-chegada) | Estadia do início ao fim: o GPS marca a chegada, a espera é contada, o motorista confirma pelo WhatsApp e a cobrança sai calculada para uma pessoa conferir e enviar | T-SQL, Python, Flask, SQL Server |
 | [gateway-whatsapp](https://github.com/llousss/gateway-whatsapp) | Porta única do WhatsApp oficial: registra, deduplica e entrega cada mensagem ao sistema certo | Python, Flask, SQLite, WhatsApp Cloud API |
 | [painel-servidor](https://github.com/llousss/painel-servidor) | Publica, testa numa cópia isolada, faz backup e vigia 23 sistemas internos | Python, Flask, WinSW, GitHub Actions |
-| [aviso-chegada](https://github.com/llousss/aviso-chegada) | Avisa por e-mail a chegada, a espera e a saída do caminhão no cliente, com painel de auditoria | T-SQL, Python |
 | [cadastros-ia](https://github.com/llousss/cadastros-ia) | Foto ou PDF de CNH, documento de veículo ou nota fiscal vira cadastro pronto para revisar | Python, Gemini, Flask |
 | [helpdesk-nfc](https://github.com/llousss/helpdesk-nfc) | Chamado aberto pela etiqueta NFC do equipamento, com agente no Windows e ações assinadas | Python, Flask, Ed25519 |
 | [toledo-retifica](https://github.com/llousss/toledo-retifica) | Gestão de uma retífica com três unidades: ordem de serviço, estoque, financeiro e folha | Flask, SQLAlchemy, MySQL |
@@ -55,9 +55,9 @@ and the design decisions (in Portuguese).
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [pedidos-por-email](https://github.com/llousss/pedidos-por-email) | Reads transport orders sent by e-mail; an LLM extracts the order and an operator reviews it before it is written to the ERP | Python, Flask, Gemini, SQL Server |
+| [aviso-chegada](https://github.com/llousss/aviso-chegada) | Truck detention end to end: GPS marks the arrival, the wait is counted, the driver confirms on WhatsApp and the bill comes out calculated for a person to review and send | T-SQL, Python, Flask, SQL Server |
 | [gateway-whatsapp](https://github.com/llousss/gateway-whatsapp) | Single entry point for the official WhatsApp API: signed webhook, deduplication and routing of each message to the right system | Python, Flask, SQLite, WhatsApp Cloud API |
 | [painel-servidor](https://github.com/llousss/painel-servidor) | Deploys, tests on an isolated copy, backs up and monitors 23 internal systems running as Windows services | Python, Flask, WinSW, GitHub Actions |
-| [aviso-chegada](https://github.com/llousss/aviso-chegada) | E-mails the customer when the truck arrives, waits and leaves, with an audit dashboard | T-SQL, Python |
 | [cadastros-ia](https://github.com/llousss/cadastros-ia) | Turns a photo or PDF of a driver's license, vehicle document or invoice into an ERP record ready for review | Python, Gemini, Flask |
 | [helpdesk-nfc](https://github.com/llousss/helpdesk-nfc) | Tickets opened from an NFC tag on each device, with a Windows agent running signed actions (Ed25519) | Python, Flask, Ed25519 |
 | [toledo-retifica](https://github.com/llousss/toledo-retifica) | Management system for an engine machine shop with three branches: work orders, stock, finance and payroll | Flask, SQLAlchemy, MySQL |
